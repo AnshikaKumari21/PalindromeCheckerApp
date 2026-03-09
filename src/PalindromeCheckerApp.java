@@ -2,13 +2,26 @@ public class PalindromeCheckerApp {
 
     public static void main(String[] args) {
 
-        // Application Entry
-        System.out.println(" Welcome to Palindrome Checker Management System ");
+        // Program starts
+        System.out.println("Palindrome Checker");
 
-        // Application Details
-        System.out.println("Application Version : 1.0");
+        // Hardcoded string
+        String text = "madam";
 
-        // Continue or Exit message
-        System.out.println("System initialized successfully.");
+        // Reverse the string
+        String reversed = "";
+        for(int i = text.length() - 1; i >= 0; i--) {
+            reversed = reversed + text.charAt(i);
+        }
+
+        // Check if palindrome
+        if(text.equals(reversed)) {
+            System.out.println(text + " is a Palindrome");
+        } else {
+            System.out.println(text + " is NOT a Palindrome");
+        }
+
+        // Program exits
+        System.out.println("Program Ended");
     }
 }
